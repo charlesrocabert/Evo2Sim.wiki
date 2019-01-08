@@ -16,5 +16,5 @@ The software is equipped with the whole tool case of experimental setups, compet
 </p>
 
 <p align="justify">
-Evo<sup>2</sup>Sim was first developed during the EvoEvo project ([http://www.evoevo.eu/](http://www.evoevo.eu/)), funded by the European Commission (FP7-ICT-610427, FET Proactive: Evolving Living Technologies).
+Evo<sup>2</sup>Sim was first developed during the EvoEvo project (http://www.evoevo.eu/), funded by the European Commission (FP7-ICT-610427, FET Proactive: Evolving Living Technologies).
 </p>
